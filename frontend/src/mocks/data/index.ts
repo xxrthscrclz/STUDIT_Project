@@ -129,7 +129,7 @@ export function allocReservationId() {
   return nextReservationId++;
 }
 
-/** 사용자별 수업 시간표 (Django: user별 ClassSchedule) */
+/** 사용자별 수업 시간표 */
 const schedulesByUser = new Map<number, ScheduleItem[]>();
 
 function cloneDemoSchedules(): ScheduleItem[] {
@@ -377,9 +377,9 @@ export function buildRecommendation(userId: number): RecommendationResult {
         dayLabel: dayLabel(new Date().getDay() === 0 ? 6 : new Date().getDay() - 1),
         startTime: '11:30',
         endTime: '13:00',
-        title: '웹서버컴퓨팅 수업 직후 복습',
+        title: '데이터베이스 수업 직후 복습',
         tag: 'after_class',
-        afterSubject: '웹서버컴퓨팅',
+        afterSubject: '데이터베이스',
         comment: '수업 내용이 생생할 때 복습하면 기억 정착에 효과적입니다.',
         studyMethod: '핵심 개념 3가지를 적고 25분 포모도로로 예제를 풀어 보세요.',
         seatId: 1,

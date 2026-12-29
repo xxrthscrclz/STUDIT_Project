@@ -27,7 +27,7 @@ public class DataInitializer implements CommandLineRunner {
                         .building("미래관")
                         .floor(1)
                         .capacity(8)
-                        .description("캠퍼스 스터디룸 시연용 데이터")
+                        .description("캠퍼스 스터디룸 샘플 데이터")
                         .build();
 
         for (int i = 1; i <= 8; i++) {
