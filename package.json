@@ -1,14 +1,6 @@
 {
   "name": "studit-monorepo",
   "private": true,
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ],
-    "ignoredBuiltDependencies": [
-      "esbuild"
-    ]
-  },
   "scripts": {
     "dev:frontend": "pnpm --filter frontend dev",
     "dev:backend": "cd backend && ./gradlew bootRun",
