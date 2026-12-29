@@ -1,7 +1,5 @@
 # StudIt — Study It, 공부 환경을 위한 스터디룸 좌석 예약
 
-> **웹서버컴퓨팅 AD 프로젝트**  
-> 팀명: StudIt | 학번: 20211882 | 이름: 박주호  
 > **주제:** 수업 시간표 + 좌석 현황 기반 스터디룸 예약 + AI 학습 시간 추천  
 > **스택:** Spring Boot 3 + React 19 + Tailwind CSS + H2 + Google Gemini API
 
@@ -184,7 +182,7 @@ cd frontend && pnpm msw:init
 
 ---
 
-## 6. 시연용 데이터
+## 6. 샘플 데이터
 
 백엔드 최초 실행 시 **미래관 1F 스터디룸**(좌석 1~8번)이 자동 생성됩니다.
 
@@ -198,11 +196,11 @@ cd frontend && pnpm msw:init
 
 ## 7. GitHub
 
-> 저장소: https://github.com/xxrthscrclz/AD_Project_STUDIT
+> 저장소: https://github.com/xxrthscrclz/STUDIT_Project
 
 ```bash
-git clone https://github.com/xxrthscrclz/AD_Project_STUDIT.git
-cd AD_Project_STUDIT
+git clone https://github.com/xxrthscrclz/STUDIT_Project.git
+cd STUDIT_Project
 pnpm install
 cp backend/.env.example backend/.env
 cp frontend/.env.example frontend/.env

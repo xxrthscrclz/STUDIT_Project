@@ -25,42 +25,42 @@ function sourceDayToApiDay(sourceDay: number): number | null {
 
 export const DEMO_SCHEDULE_SOURCES: DemoScheduleSource[] = [
   {
-    subjectName: '문학속의심리학',
+    subjectName: '심리학개론',
     days: [1],
     startTime: '10:00',
     endTime: '13:30',
     location: '북악관 604호',
   },
   {
-    subjectName: '글로벌미디어문화와영화영어',
+    subjectName: '영어회화',
     days: [1],
     startTime: '15:00',
     endTime: '18:00',
     location: '북악관 706호',
   },
   {
-    subjectName: '웹클라이언트컴퓨팅',
+    subjectName: '자료구조',
     days: [2, 4],
     startTime: '12:00',
     endTime: '13:30',
     location: '미래관 447호',
   },
   {
-    subjectName: '소프트웨어프로젝트 I',
+    subjectName: '운영체제',
     days: [2, 4],
     startTime: '13:30',
     endTime: '15:00',
     location: '미래관 424호',
   },
   {
-    subjectName: '웹서버컴퓨팅',
+    subjectName: '데이터베이스',
     days: [2, 4],
     startTime: '15:00',
     endTime: '16:30',
     location: '미래관 445호',
   },
   {
-    subjectName: '다학제간캡스톤디자인',
+    subjectName: '알고리즘',
     days: [5],
     startTime: '12:00',
     endTime: '15:00',

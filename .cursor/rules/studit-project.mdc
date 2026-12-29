@@ -21,5 +21,5 @@ Before editing code, read **AGENTS.md** at the repository root.
 
 ## Do not
 
-- Reintroduce Django `source_code/` or flat `pages/FooPage.tsx` at src root.
+- Add flat `pages/FooPage.tsx` at src root.
 - Commit `frontend/.env` secrets.
